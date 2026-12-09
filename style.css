@@ -1,0 +1,57 @@
+/* ZEESHAN FOODS - style.css. Edit colours here. */
+:root{--g:#0f3d2e;--g2:#165a43;--cr:#faf6ec;--gold:#c8962e;--gd:#7a5810;--tx:#1d1d1b}
+*{box-sizing:border-box;margin:0}
+body{font:17px/1.65 Georgia,"Times New Roman",serif;color:var(--tx);background:#fff}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--g2)}
+h1,h2,h3,.brand,.btn,nav a{font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;margin-bottom:1rem}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:.6rem;color:var(--g)}
+h3{font-size:1.2rem;color:var(--g)}
+p{margin-bottom:1rem}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+.hd{background:var(--g);position:sticky;top:0;z-index:10;border-bottom:3px solid var(--gold)}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.06em;line-height:1.2}
+.brand small{display:block;font-size:.65rem;font-weight:400;color:#e8c36a;letter-spacing:.12em}
+.nav ul{list-style:none;display:flex;gap:22px;align-items:center;padding:0}
+.nav nav a{color:#fff;text-decoration:none;font-size:.95rem}
+.nav nav a[aria-current]{border-bottom:2px solid var(--gold)}
+.nt{position:absolute;opacity:0;pointer-events:none}
+.bg{display:none;cursor:pointer;padding:12px}
+.bg i,.bg i:before,.bg i:after{display:block;width:26px;height:3px;background:#fff;position:relative;content:""}
+.bg i:before{position:absolute;top:-8px}.bg i:after{position:absolute;top:8px}
+.nt:focus-visible+.bg{outline:2px solid var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#1a1405!important;padding:12px 24px;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid var(--gold)}
+.btn:hover{background:#e0ad43}
+.btn.alt{background:transparent;color:#fff!important;border-color:#fff}
+.btn.alt.dk{color:var(--g)!important;border-color:var(--g)}
+.btn.sm{padding:8px 16px;font-size:.85rem}
+.hero{background:linear-gradient(90deg,rgba(15,61,46,.96) 35%,rgba(15,61,46,.55)),url(images/hero-ghee.jpg) center/cover;color:#fff;padding:110px 0}
+.hero .wrap>*{max-width:620px}
+.tag{color:#e8c36a;font-family:"Trebuchet MS",sans-serif;letter-spacing:.15em}
+.hero p{font-size:1.1rem}
+.ph{background:var(--g);color:#fff;padding:60px 0}.ph h1{margin:0}.ph p{color:#e8c36a;margin:0}
+.sec{padding:70px 0}.cr{background:var(--cr)}.gn{background:var(--g);color:#fff}.gn h2{color:#fff}
+.ctr{text-align:center}.lead{max-width:60ch;margin-bottom:2rem}.note{color:var(--gd);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:1.5rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.two img{border-radius:6px}
+.card{background:#fff;border:1px solid #e5dcc3;border-radius:8px;overflow:hidden;box-shadow:0 6px 20px rgba(15,61,46,.08)}
+.cb{padding:20px}.wt{color:var(--gd);font-weight:700;margin:0}.pr{font-size:1.25rem;color:var(--g);margin:.4rem 0 1rem}.pr small{font-size:.7rem;color:#666}
+.wc{border-left:4px solid var(--gold);padding:4px 0 4px 16px}.wc p{margin:.3rem 0 0}
+blockquote{background:var(--cr);border-radius:8px;padding:24px;font-style:italic}cite{display:block;margin-top:.8rem;font-size:.9rem;color:var(--gd)}
+.ft{background:#0a2a20;color:#e9e4d3;padding-top:50px}.ft h2,.ft h3{color:#e8c36a}.ft a{color:#fff}
+.fg{display:grid;grid-template-columns:2fr 1fr 1.5fr;gap:30px}.ft ul{list-style:none;padding:0}.ft li{margin-bottom:.4rem}
+.soc a{display:inline-block;border:1px solid var(--gold);padding:4px 14px;border-radius:30px;text-decoration:none}
+.soon{opacity:.5;font-size:.9rem}
+.cp{text-align:center;padding:24px 0;margin:30px 0 0;border-top:1px solid #1d4a3b;font-size:.85rem}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:900px){.grid,.fg,.two{grid-template-columns:1fr 1fr}.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+.bg{display:block}.nav{flex-wrap:wrap}
+.nav nav{display:none;width:100%;order:3;padding-bottom:14px}
+.nt:checked~nav{display:block}.nav ul{flex-direction:column;align-items:flex-start;gap:12px}
+.grid,.grid4,.fg,.two{grid-template-columns:1fr}.hero{padding:70px 0}.sec{padding:50px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
